@@ -1,0 +1,403 @@
+1
+00:00:00,000 --> 00:00:03,582
+There's a job that typically needs only a high school diploma,
+
+2
+00:00:03,582 --> 00:00:07,741
+and it pays more than the typical job that requires a bachelor's degree.
+
+3
+00:00:07,741 --> 00:00:10,399
+Elevator installers and repairers: a median of
+
+4
+00:00:10,399 --> 00:00:13,172
+about a hundred and ten thousand dollars a year.
+
+5
+00:00:13,172 --> 00:00:17,216
+The typical job that requires a bachelor's: about ninety-six thousand.
+
+6
+00:00:17,336 --> 00:00:18,933
+And parents are noticing.
+
+7
+00:00:18,933 --> 00:00:21,998
+Thirty-five percent now say career and technical
+
+8
+00:00:21,998 --> 00:00:25,447
+education is the best fit for high-achieving students.
+
+9
+00:00:25,447 --> 00:00:27,555
+In 2019, it was thirteen percent.
+
+10
+00:00:27,675 --> 00:00:29,872
+So is trade school the smarter bet now?
+
+11
+00:00:33,189 --> 00:00:34,810
+But one number can fool you.
+
+12
+00:00:34,810 --> 00:00:39,614
+Elevator installers are a small field, with about nineteen hundred openings a year.
+
+13
+00:00:39,614 --> 00:00:42,334
+And that comparison is about jobs, not schools.
+
+14
+00:00:42,334 --> 00:00:46,096
+It doesn't tell you what a graduate of any one program will earn.
+
+15
+00:00:46,216 --> 00:00:50,482
+So let's look at the whole picture: pay, cost, and what AI is doing to both.
+
+16
+00:00:50,832 --> 00:00:52,313
+Start with the big numbers.
+
+17
+00:00:52,313 --> 00:00:55,329
+Workers with a bachelor's degree earn a median of about
+
+18
+00:00:55,329 --> 00:00:58,016
+fifteen hundred and seventy-eight dollars a week.
+
+19
+00:00:58,016 --> 00:01:01,360
+With a high school diploma, about nine hundred and sixty-six.
+
+20
+00:01:01,360 --> 00:01:04,870
+Unemployment: two point eight percent, against four point three.
+
+21
+00:01:04,990 --> 00:01:05,972
+Across all jobs,
+
+22
+00:01:05,972 --> 00:01:11,005
+the typical job that requires a bachelor's pays about ninety-six thousand dollars.
+
+23
+00:01:11,005 --> 00:01:15,486
+A job that starts with a high school diploma, about forty-eight thousand.
+
+24
+00:01:15,606 --> 00:01:17,553
+On average, the degree still pays.
+
+25
+00:01:17,553 --> 00:01:21,448
+And one of the weakest spots is in between: some college, no degree.
+
+26
+00:01:21,448 --> 00:01:25,172
+Those workers earn about a thousand and sixty-two dollars a week,
+
+27
+00:01:25,172 --> 00:01:28,150
+much closer to high school pay than to a bachelor's.
+
+28
+00:01:28,270 --> 00:01:30,754
+But the start is rougher than it used to be.
+
+29
+00:01:30,754 --> 00:01:34,254
+Recent college grads are unemployed at five point two percent.
+
+30
+00:01:34,254 --> 00:01:38,658
+And forty-two and a half percent are working jobs that don't require a degree.
+
+31
+00:01:38,658 --> 00:01:41,368
+Their typical pay: about sixty thousand dollars.
+
+32
+00:01:41,718 --> 00:01:42,994
+Then there's the price.
+
+33
+00:01:42,994 --> 00:01:45,656
+The average sticker price for a year at a public
+
+34
+00:01:45,656 --> 00:01:48,540
+two-year college is about forty-two hundred dollars.
+
+35
+00:01:48,540 --> 00:01:52,146
+A public four-year in-state, about twelve thousand three hundred.
+
+36
+00:01:52,146 --> 00:01:55,252
+A private nonprofit four-year, about forty-six thousand.
+
+37
+00:01:55,252 --> 00:01:58,358
+That's tuition and fees, before aid, and before housing.
+
+38
+00:01:58,478 --> 00:02:02,702
+Americans now owe about one point six six trillion dollars in student loans.
+
+39
+00:02:03,052 --> 00:02:05,075
+So what do the trades actually pay?
+
+40
+00:02:05,075 --> 00:02:08,601
+Electricians: a median of about sixty-three thousand dollars,
+
+41
+00:02:08,601 --> 00:02:12,359
+with jobs projected to grow nine percent over the next ten years,
+
+42
+00:02:12,359 --> 00:02:15,076
+and about seventy-two thousand openings a year.
+
+43
+00:02:15,076 --> 00:02:18,486
+Plumbers: about sixty-four thousand, growing seven percent.
+
+44
+00:02:18,486 --> 00:02:22,359
+HVAC technicians: about sixty-one thousand, growing eleven percent.
+
+45
+00:02:22,479 --> 00:02:26,242
+That's above the typical job that starts with a high school diploma,
+
+46
+00:02:26,242 --> 00:02:28,290
+and below the typical bachelor's job.
+
+47
+00:02:28,290 --> 00:02:29,895
+And the path in is different.
+
+48
+00:02:29,895 --> 00:02:33,658
+Electricians usually start with a four- to five-year apprenticeship.
+
+49
+00:02:33,778 --> 00:02:35,645
+Some two-year paths go further.
+
+50
+00:02:35,645 --> 00:02:38,235
+Dental hygienists need an associate degree,
+
+51
+00:02:38,235 --> 00:02:41,668
+and earn a median of about ninety-eight thousand dollars.
+
+52
+00:02:41,668 --> 00:02:44,679
+Respiratory therapists, about eighty-two thousand.
+
+53
+00:02:44,799 --> 00:02:47,844
+And jobs that start with a certificate instead of a
+
+54
+00:02:47,844 --> 00:02:51,068
+degree are projected to grow five point seven percent.
+
+55
+00:02:51,068 --> 00:02:53,695
+Jobs that need a bachelor's, five point six.
+
+56
+00:02:54,045 --> 00:02:55,006
+Now the AI part.
+
+57
+00:02:55,006 --> 00:02:58,912
+The Bureau of Labor Statistics projects office and administrative
+
+58
+00:02:58,912 --> 00:03:02,457
+support jobs will shrink four percent over the next decade,
+
+59
+00:03:02,457 --> 00:03:04,861
+about seven hundred fifty thousand jobs,
+
+60
+00:03:04,861 --> 00:03:07,805
+and it names AI-powered automation as one reason.
+
+61
+00:03:07,925 --> 00:03:10,845
+The fastest-growing jobs include solar installers,
+
+62
+00:03:10,845 --> 00:03:15,109
+up thirty-seven percent, and wind turbine technicians, up thirty percent.
+
+63
+00:03:15,109 --> 00:03:16,685
+But those are small fields,
+
+64
+00:03:16,685 --> 00:03:20,131
+with about thirty-one thousand and twelve thousand workers.
+
+65
+00:03:20,131 --> 00:03:22,000
+And degree jobs are growing too.
+
+66
+00:03:22,000 --> 00:03:25,738
+Data scientists are projected to grow about thirty-five percent.
+
+67
+00:03:25,858 --> 00:03:29,214
+Microsoft researchers found the jobs where AI chatbots
+
+68
+00:03:29,214 --> 00:03:32,694
+help least are physical ones: forestry and conservation,
+
+69
+00:03:32,694 --> 00:03:35,864
+plant operators, groundskeeping, home health aides.
+
+70
+00:03:35,984 --> 00:03:39,993
+And in Anthropic's data, the workers most exposed to AI earn more,
+
+71
+00:03:39,993 --> 00:03:42,787
+and are more likely to hold a graduate degree.
+
+72
+00:03:42,787 --> 00:03:44,730
+About thirty percent of workers,
+
+73
+00:03:44,730 --> 00:03:48,314
+like cooks and motorcycle mechanics, show no AI use at all.
+
+74
+00:03:48,434 --> 00:03:52,424
+So far, AI exposure is highest further up the education ladder.
+
+75
+00:03:52,774 --> 00:03:54,727
+But trades aren't a magic exit.
+
+76
+00:03:54,727 --> 00:03:59,010
+Welders are projected to grow just two percent, slower than average.
+
+77
+00:03:59,010 --> 00:04:00,899
+And the work can be dangerous.
+
+78
+00:04:00,899 --> 00:04:06,064
+In 2024, more than a thousand construction and extraction workers died on the job.
+
+79
+00:04:06,184 --> 00:04:09,604
+The New York Fed also notes that part of the pay gap may come
+
+80
+00:04:09,604 --> 00:04:12,800
+from differences between the people who choose each path,
+
+81
+00:04:12,800 --> 00:04:14,202
+not only from the degree.
+
+82
+00:04:14,202 --> 00:04:18,856
+And young workers getting into AI-exposed jobs less often is a small effect so far.
+
+83
+00:04:19,206 --> 00:04:21,219
+Families are already shifting.
+
+84
+00:04:21,219 --> 00:04:22,091
+In fall 2025,
+
+85
+00:04:22,091 --> 00:04:27,191
+enrollment in undergraduate certificate programs rose six point six percent.
+
+86
+00:04:27,191 --> 00:04:31,351
+Mechanic and repair technology programs, up about ten percent.
+
+87
+00:04:31,351 --> 00:04:35,377
+Two-year computer science programs, down almost six percent.
+
+88
+00:04:35,497 --> 00:04:39,044
+And the share of parents who prefer their kid go to college
+
+89
+00:04:39,044 --> 00:04:42,772
+fell from seventy-four percent in 2019 to fifty-eight percent.
+
+90
+00:04:43,122 --> 00:04:45,729
+So, is trade school better than college now?
+
+91
+00:04:45,729 --> 00:04:46,854
+For some kids, yes.
+
+92
+00:04:46,854 --> 00:04:47,743
+For others, no.
+
+93
+00:04:47,743 --> 00:04:51,534
+The data says the better question isn't college or trade school.
+
+94
+00:04:51,534 --> 00:04:52,423
+It's which job.
+
+95
+00:04:52,543 --> 00:04:55,431
+An associate degree in dental hygiene can lead to a
+
+96
+00:04:55,431 --> 00:04:58,320
+job that pays more than the typical bachelor's job.
+
+97
+00:04:58,320 --> 00:05:02,058
+A four-year degree in the wrong field can leave you underemployed.
+
+98
+00:05:02,178 --> 00:05:05,529
+So ask four things about any path: What job does it lead to?
+
+99
+00:05:05,529 --> 00:05:07,093
+How many openings are there?
+
+100
+00:05:07,093 --> 00:05:09,439
+Can AI do that work, or just help with it?
+
+101
+00:05:09,439 --> 00:05:11,394
+And what will it cost to get there?
