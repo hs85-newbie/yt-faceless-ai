@@ -62,3 +62,9 @@ Narration uses a synthetic (AI) voice. No AI-generated video or images. Piano sa
 | `EP005_short_3.mp4` | 42초 | Is Trade School Better? Part 3/3: Office Jobs -4%, Solar Installers +37% | Is trade school better than college? Part 3 of 3. BLS projects office and administrative support jobs will shrink 4% by 2035, naming AI-powered automation as one reason, while solar installers grow 37%. |
 
 3편 출처 줄은 "Microsoft Research, Tomlinson et al., "Working with AI" (Oct 2026)"을 더한다.
+
+## 업로드 기록
+- 2026-11-25 롱폼 공개: https://youtu.be/hI7igGAItU0 (5:11, 영어 자막·챕터 9개·태그·해시태그)
+- 숏폼 3편 공개: 1편 https://youtube.com/shorts/FNjgsHx__iQ · 2편 https://youtube.com/shorts/8HCrDV7p4vc · 3편 https://youtube.com/shorts/-4mbds7Gbjc
+- 남은 일: 스튜디오 "동영상에서 선택"으로 0:30~0:32 프레임 썸네일 지정(사용자)
+- 스프린트 #30 마지막 편 공개 → 14일 관찰 시작(2026-11-25 ~ 2026-12-09)
