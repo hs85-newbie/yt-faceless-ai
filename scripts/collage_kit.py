@@ -98,6 +98,42 @@ def fork(t0, left, right):
     return road + card(233, 144, 610, 269, left, round(t0 + F(13), 3), 31) + card(1077, 144, 610, 269, right, round(t0 + F(34), 3), 32, rot=1.618)
 
 
+def trio(t0, rows):
+    """카드 세 장(폭 521 · 사이 89): 숫자는 89px — 144로는 521 카드에 꽉 찬다. rows = [(값, kind, 라벨, 작은 글)]."""
+    return "".join(card(89 + i * (521 + 89), 233, 521, 377,
+                        f'<div class="n" style="color:{COL[k]};font-size:89px">{v}</div><div class="lab">{lab}</div><div class="sub">{sub}</div>',
+                        round(t0 + F(13) + i * F(55), 3), 90 + i, rot=(-2.618, 1.618, -2.618)[i]) for i, (v, k, lab, sub) in enumerate(rows))
+
+
+def tags(t0, names, y=233, seed=100, step=F(13)):
+    """작은 이름표 카드를 한 줄 4장씩(폭 377 · 높이 144 · 사이 55)."""
+    return "".join(card(89 + (i % 4) * (377 + 55), y + (i // 4) * (144 + 55), 377, 144, f'<div class="lab">{n}</div>',
+                        round(t0 + i * step, 3), seed + i, rot=(-2.618, 1.618)[i % 2]) for i, n in enumerate(names))
+
+
+def stack(t0, x, head, kind, names, seed):
+    """제목 도장 + 이름표 세로 세 장(폭 610 · 높이 144 · 사이 34)."""
+    out = [stamp(head, t0, x, 178, color=COL[kind], rot=-3)]
+    for i, n in enumerate(names):
+        out.append(card(x, 377 + i * (144 + 34), 610, 144, f'<div class="lab">{n}</div>', round(t0 + F(21) + i * F(13), 3), seed + i,
+                        rot=(-2.618, 1.618)[i % 2]))
+    return "".join(out)
+
+
+def word(x, text, sub, t, seed, rot=-2.618):
+    """큰 낱말 카드(폭 610 · 높이 269): 55px 굵은 글 + 작은 설명."""
+    return card(x, 233, 610, 269, f'<div class="kin" style="font-size:55px;color:var(--g-ink)">{text}</div><div class="sub">{sub}</div>', t, seed, rot=rot)
+
+
+def single(t, value, kind, label, sub, seed=60):
+    """숫자 카드 한 장, 가운데(폭 610 · 높이 377)."""
+    return card((1920 - 610) // 2, 233, 610, 377, num(value, kind, label, sub), t, seed)
+
+
+def note(text, t, seed=52, y=787):
+    return card(89, y, 987, 144, f'<div class="note">{text}</div>', t, seed, rot=1.618)
+
+
 def write(ep, L, end, shots, final, work="v1"):
     """shots = {줄 id: (화면 html, 출처)} → output/NNN/03_work/collage/ (npx hyperframes render로 렌더)."""
     ids, out, body = list(shots), R / f"output/{ep}/03_work/collage", []
