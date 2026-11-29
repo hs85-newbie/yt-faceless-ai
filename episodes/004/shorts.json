@@ -39,5 +39,33 @@
    "kind": "bad",
    "line": "EMPLOYMENT IN THE MOST AI-EXPOSED JOBS"
   }
+ },
+ {
+  "id": "1b",
+  "t0": 23.711,
+  "t1": 48.569,
+  "kicker": "WHICH MAJORS ARE AI-PROOF? &middot; PART 1/3",
+  "title": "TEACHING: <span class='good'>0.7%</span> JOBLESS. BUT <span class='bad'>$46,000</span> PAY.",
+  "next_kicker": "NEXT &middot; PART 2/3",
+  "next": "THE MAJORS THAT WIN ON BOTH",
+  "slam": {
+   "num": "0.7%",
+   "kind": "good",
+   "line": "UNEMPLOYED: SPECIAL EDUCATION GRADS"
+  }
+ },
+ {
+  "id": "2b",
+  "t0": 48.919,
+  "t1": 88.397,
+  "kicker": "WHICH MAJORS ARE AI-PROOF? &middot; PART 2/3",
+  "title": "LOW UNEMPLOYMENT AND <span class='good'>$70,000+</span> TO START",
+  "next_kicker": "NEXT &middot; PART 3/3",
+  "next": "WHAT THESE MAJORS HAVE IN COMMON",
+  "slam": {
+   "num": "$70,000+",
+   "kind": "good",
+   "line": "STARTING PAY, LOW-UNEMPLOYMENT MAJORS"
+  }
  }
 ]

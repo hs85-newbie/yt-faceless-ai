@@ -61,6 +61,12 @@
 | EP002 2편 | 130 | https://youtube.com/shorts/OsuUt9lf4sY | $87,000 / WHAT CS GRADS WHO GET HIRED START AT |
 | EP004 3편 | 76 | https://youtube.com/shorts/ApOIR-bFeuI | −11% / EMPLOYMENT IN THE MOST AI-EXPOSED JOBS |
 | EP005 1편 | 40 | https://youtube.com/shorts/DE5NgOFymNI | $1,062 / A WEEK: SOME COLLEGE, NO DEGREE |
+| EP004 1편 | 53 | https://youtube.com/shorts/aTNO_60ScMk | 0.7% / UNEMPLOYED: SPECIAL EDUCATION GRADS |
+| EP004 2편 | 53 | https://youtube.com/shorts/iaiGKXjxBoc | $70,000+ / STARTING PAY, LOW-UNEMPLOYMENT MAJORS |
+| EP005 2편 | 25 | https://youtube.com/shorts/1bMw2hEaaX4 | $98,100 / DENTAL HYGIENISTS, ASSOCIATE DEGREE |
+| EP005 3편 | 12 | https://youtube.com/shorts/P8Z6QQTzPqM | −4% / OFFICE & ADMIN JOBS BY 2035 |
+
+- 아래 4편은 같은 날(11/30) 사용자 지시("에피 4-5도 동일하게")로 추가. EP004·EP005는 숏폼 6편 모두 원본-실험판 쌍이 생겼다
 
 - 비교 지표: 편별 "계속 시청함" 비율(원본 vs 실험판). 같은 공개 후 일수끼리 비교한다
 - 위험: 같은 구간을 다시 올린 것이라 유튜브가 중복으로 보고 노출을 줄일 수 있다(미확인)

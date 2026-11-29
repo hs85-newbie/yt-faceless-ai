@@ -39,5 +39,33 @@
    "kind": "bad",
    "line": "A WEEK: SOME COLLEGE, NO DEGREE"
   }
+ },
+ {
+  "id": "2b",
+  "t0": 123.052,
+  "t1": 164.68,
+  "kicker": "IS TRADE SCHOOL BETTER? &middot; PART 2/3",
+  "title": "ELECTRICIANS <span class='good'>$63,190</span>. DENTAL HYGIENISTS <span class='good'>$98,100</span>.",
+  "next_kicker": "NEXT &middot; PART 3/3",
+  "next": "WHERE AI COMES IN",
+  "slam": {
+   "num": "$98,100",
+   "kind": "good",
+   "line": "DENTAL HYGIENISTS, ASSOCIATE DEGREE"
+  }
+ },
+ {
+  "id": "3b",
+  "t0": 174.045,
+  "t1": 215.86,
+  "kicker": "IS TRADE SCHOOL BETTER? &middot; PART 3/3",
+  "title": "OFFICE JOBS <span class='bad'>&minus;4%</span>. SOLAR INSTALLERS <span class='good'>+37%</span>.",
+  "next_kicker": "FULL VIDEO &middot; ON THE CHANNEL",
+  "next": "SO WHICH PATH? ASK WHICH JOB.",
+  "slam": {
+   "num": "&minus;4%",
+   "kind": "bad",
+   "line": "OFFICE &amp; ADMIN JOBS BY 2035"
+  }
  }
 ]
