@@ -54,6 +54,12 @@ def page(s, dur, caps):
     nxt_t = round(dur - 89 / 30, 3)
     nxt = (f'<div id="nxt" class="clip nxt" data-start="{nxt_t}" data-duration="{round(dur - nxt_t, 3)}" data-track-index="3">'
            f'<div class="kick">{s["next_kicker"]}</div><div class="ttl" style="font-size:{title_size(s["next"])}px">{no_break_hyphen(s["next"])}</div></div>') if s.get("next") else ""
+    # 첫 1초 실험(2026-11-30 사용자 지시): 피드 이탈 90.4% → 첫 34프레임에 숫자 하나를 화면 가득, 글은 한 줄. 0프레임부터 보이게(피드 첫 화면)
+    # WHY: 1.618배에서 줄어드는 동작을 넣었더니 0프레임 숫자가 화면 밖으로 넘쳤다 → 처음부터 최종 크기로 정지
+    sl = s.get("slam")
+    slam = (f'<div id="slam" class="clip slam" data-start="0" data-duration="{round(34 / 30, 3)}" data-track-index="4">'
+            f'<div class="sn" style="color:var(--g-{sl["kind"]});font-size:{fit_size(sl["num"], W - PAD_L - PAD_R, sizes=(377, 233, 144), by="word")}px">{sl["num"]}</div>'
+            f'<div class="sl">{sl["line"]}</div></div>') if sl else ""
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width={W}, height={H}" />
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
@@ -73,6 +79,10 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: var(--g
 .nxt {{ position: absolute; left: 0; top: 0; width: {W}px; height: {VID_Y}px; padding: 89px {PAD_R}px 55px {PAD_L}px; background: var(--g-second);
         display: flex; flex-direction: column; justify-content: flex-end; gap: 21px; color: var(--g-main); }}
 .nxt .kick {{ color: var(--g-loud); }}
+.slam {{ position: absolute; inset: 0; background: var(--g-main); padding: 0 {PAD_R}px 0 {PAD_L}px;
+         display: flex; flex-direction: column; justify-content: center; gap: 34px; }}
+.sn {{ font-family: 'Archivo Black', sans-serif; line-height: 1.0; transform-origin: left center; }}
+.sl {{ font: 800 55px/1.236 var(--gb-sans); color: var(--g-ink); }}
 </style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{dur}" data-width="{W}" data-height="{H}">
 <div class="top"><div class="kick">{s["kicker"]}</div><div class="ttl">{no_break_hyphen(s["title"])}</div></div>
@@ -80,6 +90,7 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: var(--g
 <div class="band"></div>
 {cap_html}
 {nxt}
+{slam}
 </div>
 <script>
 window.__timelines = window.__timelines || {{}};
