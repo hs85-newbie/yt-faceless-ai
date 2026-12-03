@@ -89,3 +89,17 @@
 - 조회수는 실험판이 하루 만에 원본 5~9일치에 가깝거나 넘는다. 피드 노출은 많이 받았지만 더 많이 넘겨졌다.
 - 아직 결론이 아니다: 실험판은 하루치, 원본은 5~9일치라 공개 후 같은 기간끼리 비교한 게 아니다. 새로 올린 숏폼은 처음에 넓게 뿌려져 넘김 비율이 높을 수 있다(미확인). 조회 수십 건이라 한두 명에 퍼센트가 크게 흔들린다(EP005 3편 원본 25% = 12회 중 3회).
 - 다음 비교: 실험판도 공개 5일째(12/5)에 다시 보고, 원본의 5일째 값과 맞춘다(원본 5일째 = 위 EP004·EP005 값).
+
+## 변경: 롱폼 제목을 실제 검색 질문으로 (2026-12-03)
+
+근거: 유튜브 자동완성(미국·영어)에 실제로 뜨는 질문 — "is college worth it in 2026", "is computer science worth it 2026", "which jobs are safe from ai", "is trade school worth it". 설명란·썸네일은 그대로, 제목만 바꿨다. 되돌리려면 아래 이전 제목으로 다시 저장.
+
+| 영상 | 이전 제목 | 새 제목 |
+|---|---|---|
+| EP002 u5BlSFFWP2c | Is Computer Science Still Worth It? What the Job Data Says | Is Computer Science Worth It in 2026? What the Job Data Says |
+| EP003 QYcN9KHF8VI | Is College Still Worth It With AI? What the Job Data Says | Is College Worth It in 2026? What the Job Data Says |
+| EP004 2WDdW_244BA | Which College Majors Are AI-Proof? What the Job Data Says | Which Jobs Are Safe From AI? What the Data Says About College Majors |
+| EP005 hI7igGAItU0 | Is Trade School Better Than College Now? What the Job Data Says | Is Trade School Worth It? Trade School vs College in 2026 |
+
+- 비교 지표: 영상별 "YouTube 검색" 유입 조회수와 노출 클릭률, 바꾸기 전 7일 vs 바꾼 뒤 7일.
+- EP005 썸네일은 아직 자동 생성 프레임(견습 막대)이다 — 0:30~0:32 제목 장면 지정 필요(사용자).
