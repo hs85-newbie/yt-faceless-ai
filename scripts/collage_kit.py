@@ -134,8 +134,20 @@ def note(text, t, seed=52, y=787):
     return card(89, y, 987, 144, f'<div class="note">{text}</div>', t, seed, rot=1.618)
 
 
-def write(ep, L, end, shots, final, work="v1"):
-    """shots = {줄 id: (화면 html, 출처)} → output/NNN/03_work/collage/ (npx hyperframes render로 렌더)."""
+def clips_html(clips, out):
+    """clips = [(mp4 경로, 시작 초, 길이 초)] → 숏 위를 덮는 무음 <video>(papercraft 오프닝 등). 파일은 assets/로 복사.
+    WHY: 숏 안에 넣으면 display 토글과 영상 재생이 엇갈릴 수 있어 숏 밖 형제로 둔다(2026-12-08 3초 시험 렌더로 확인)."""
+    tags = []
+    for i, (src, t0, dur) in enumerate(clips):
+        name = f"clip{i}{Path(src).suffix}"
+        shutil.copy(src, out / "assets" / name)
+        tags.append(f'\n<video class="clip" src="assets/{name}" data-start="{t0}" data-duration="{dur}" data-track-index="{1 + i}" '
+                    f'muted playsinline style="position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover"></video>')
+    return "".join(tags)
+
+
+def write(ep, L, end, shots, final, work="v1", clips=()):
+    """shots = {줄 id: (화면 html, 출처)} → output/NNN/03_work/collage/ (npx hyperframes render로 렌더). clips는 clips_html 참고."""
     ids, out, body = list(shots), R / f"output/{ep}/03_work/collage", []
     for i, k in enumerate(ids):
         html, src = shots[k]
@@ -147,5 +159,5 @@ def write(ep, L, end, shots, final, work="v1"):
     shutil.copy(R / f"output/{ep}/03_work/{work}/mix.wav", out / "assets/mix.wav")
     for f in ("hyperframes.json", "meta.json", "package.json"): shutil.copy(R / "episodes/002/film" / f, out / f)
     (out / "index.html").write_text((R / "scripts/collage.html").read_text().replace("{{ROOT_CSS}}", root_css()).replace("{{END}}", str(end))
-                                    .replace("{{SHOTS}}", "\n".join(body)).replace("{{DRAFT}}", draft))
+                                    .replace("{{SHOTS}}", "\n".join(body)).replace("{{CLIPS}}", clips_html(clips, out)).replace("{{DRAFT}}", draft))
     print(f"EP{ep} collage: {len(ids)} shots · T {end:.1f}s · 0.618T {round(end * 0.618, 2)} → {out}")
