@@ -1,0 +1,35 @@
+# EP008 — 진행 상태
+
+시작: 2026-12-08 09:00 (사용자 지정). 제작 순서는 `.claude/skills/yt-pipeline/SKILL.md`의 "2026-12-08 갱신" 표.
+이번 편에 새로 넣는 것(효과를 따로 잰다): ① `yt-script` 훅 채점 게이트 ② `yt-package` 제목·썸네일 점검 ③ papercraft 오프닝.
+
+## 사전 준비 (2026-12-08 새벽, 완료)
+- [x] 라이선스: yt-* 스킬 MIT(GitHub Jakeschincariol/youtube-agent-skill LICENSE 확인), papercraft MIT(SKILL.md 명시)
+- [x] papercraft 실행 환경: `~/.venvs/papercraft`(numpy·Pillow·Playwright, 설치된 Chrome 사용). 1080p 렌더 약 4fps 실측(2초 = 15초)
+- [x] HyperFrames 안 papercraft 클립 재생 확인(3초 시험 렌더, workerCount 1) → `collage_kit.write(..., clips=…)` 추가, EP007 출력 바이트 동일 확인
+- [x] `scripts/papercraft_clip.py` — 장면 코드만 레포, 라이브러리는 빌드 때 스킬에서 복사
+- [x] 목소리 기준 `docs/voice.md`에 12/3 톤 반영, `~/.claude/youtube/voice.md` 심링크(현재 이 워크트리 파일을 가리킴 — 머지 후 메인 체크아웃으로 다시 연결)
+- [x] yt-viral 입력: `docs/research/collected_2026-12-08.json`(13채널 515편) → `swipe_2026-12-08.txt`
+
+## 기준선 (지난 편, 같은 도구로 채점)
+| 편 | 훅 점수(hookscore) | 제목 점수(title.py) | 지적 |
+|---|---|---|---|
+| EP003 | 32 WEAK | 80 | 숫자·이름 없음, 모바일에서 뒤가 잘림 |
+| EP004 | 33 WEAK | 76 | 〃 |
+| EP005 | 34 WEAK | 58 | 63자(데스크톱 60자에서 잘림) |
+| EP007 | 41 WEAK | 76 (썸네일 짝 62) | 썸네일이 제목 낱말 반복(gambling, kalshi) |
+- 훅 공통 약점: 첫 여섯 단어 안에 "you"가 없음, 시청자가 잃을 것(stakes)이 안 보임. 도구는 규칙 기반 점수라 참고값으로 쓴다.
+- 챕터 도구는 EP007 경계 8개 중 7개를 사람이 정한 것과 같게 찾았다 → 7단계에 그대로 쓴다.
+
+## 단계
+- [ ] 1 주제 — 게이트 1
+- [ ] 2 리서치
+- [ ] 3 대본(훅 채점) — 게이트 2
+- [ ] 4 제목·썸네일(title.py)
+- [ ] 4b papercraft 오프닝 스틸 — 게이트 2b
+- [ ] 5 음성
+- [ ] 6 모션 테스트 → 전체 렌더 — 게이트 3
+- [ ] 7 챕터·설명
+- [ ] 8 숏폼
+- [ ] 9 업로드 — 게이트 4
+- [ ] 10 측정(48시간·7일 리텐션)

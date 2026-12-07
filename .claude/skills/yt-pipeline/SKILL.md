@@ -1,10 +1,10 @@
 ---
 name: yt-pipeline
 description: >-
-  영어 AI×경제 설명형 롱폼 1편을 만들고, 그 롱폼을 잘라 쇼츠·릴스·틱톡까지 만드는
-  이 레포 전용 제작 순서. 설치된 유튜브 스킬 10개(/yt-viral, /yt-script, /yt-package,
-  /yt-chapters, /yt-seo, /yt-shorts, /yt-retention, /yt-comment, /yt-audit, /yt-plan)와
-  /watch, /hyperframes, /media-use, Voicebox를 단계별로 부른다. 사람 확인 게이트 5곳에서 멈춘다.
+  영어 질문형 데이터 설명 롱폼 1편을 만들고, 그 롱폼을 잘라 쇼츠·릴스·틱톡까지 만드는
+  이 레포 전용 제작 순서. 유튜브 스킬(/yt-viral, /yt-script, /yt-package, /yt-chapters, /yt-seo,
+  /yt-shorts, /yt-retention, /yt-audit)의 도구를 단계별 게이트로 실제 실행하고, 화면은 문서 콜라주
+  (scripts/collage_kit.py) + papercraft 오프닝, 음성은 Kokoro(npx hyperframes tts). 사람 확인 게이트에서 멈춘다.
   트리거 — "새 영상 만들자", "다음 편", "에피소드 시작", "/yt-pipeline", "/yt-pipeline 003 --from script".
 ---
 
@@ -52,6 +52,25 @@ description: >-
 | 8 | 숏폼 | `/yt-shorts` → ffmpeg로 16:9 구간을 잘라 세로 캔버스에 얹기 | `output/NNN/short_1~3.mp4`, `08_shorts.md` | |
 | 9 | 업로드 | `scripts/` 업로드(유튜브·릴스), 틱톡은 수동 | 링크 기록 | **게이트 4** |
 | 10 | 측정 | `/yt-retention`(48시간·7일), `/yt-comment`, 4편마다 `/yt-audit`, 월 1회 `/yt-plan` | `10_metrics.md` | |
+
+### 2026-12-08 갱신 — 실제로 쓰는 도구와 스킬 조합 (위 표보다 이게 우선)
+
+사용자 지시(2026-12-08): "보유 스킬을 단계마다 하나씩, 효과가 확인된 것만 남긴다." 한 편에 새 장치 하나씩 넣고 효과를 따로 잰다.
+yt 스킬 도구 위치: `~/.agents/skills/yt-*/` (MIT, Jakeschincariol/youtube-agent-skill). 목소리 기준 `docs/voice.md`(= `~/.claude/youtube/voice.md` 심링크).
+
+| # | 단계 | 실행하는 것 | 통과 기준(게이트) |
+|---|---|---|---|
+| 1 | 주제 | 유튜브 자동완성 질문 + `python3 -I ~/.agents/skills/yt-viral/swipe.py docs/research/collected_*.json --min 2.0` | 후보마다: 실제 검색 질문 1개, 배수 2× 이상 참고작 1개, 뒤집는 숫자 1개. **게이트 1** |
+| 2 | 리서치 | 웹 1차 자료, 서브 에이전트 수집 + 별도 에이전트 원문 대조(✔) | 숫자마다 출처, 미확인은 쓰지 않음 |
+| 3 | 대본 | `docs/voice.md` 톤 + 훅 5개 → `hookscore.py`로 채점, 상위 2개 제시 | 이긴 훅이 직전 편 기준선(EP007 41점)보다 높을 것. 숫자는 02_research 번호 대조. **게이트 2** |
+| 4 | 제목·썸네일 | 제목 10개 → `title.py titles.txt`, 상위 3개 + `title.py --title … --thumb …` | 80점 이상, 썸네일 문구가 제목 낱말을 반복하지 않음, 썸네일 3단어 이하 |
+| 4b | 오프닝 | papercraft 장면 `episodes/NNN/papercraft/scene.js` → `~/.venvs/papercraft/bin/python scripts/papercraft_clip.py NNN` | 스틸 승인 후 클립 렌더. 숫자·출처는 콜라주에, papercraft는 장소·상황 장면만. **게이트 2b** |
+| 5 | 음성 | `extract_lines.py` → `tts_all.py`(Kokoro) → `assemble_voice.py` → `golden_bgm.py` | 길이·0.618T 클라이맥스 위치 확인 |
+| 6 | 화면·렌더 | `scripts/epNNN_collage.py` (`write(..., clips=[(오프닝 mp4, 0, 초)])`) → `PRODUCER_LOW_MEMORY_MODE=1 npx hyperframes render` | 모션 테스트(오프닝 포함 60~90초) 승인 후 전체 렌더. workerCount 1. **게이트 3** |
+| 7 | 챕터·설명 | `chapters.py subs/en.srt --target 8` → 제목 다시 쓰기, `/yt-seo` 질의 3개 검사 | 00:00 시작·3개 이상·10초 이상 |
+| 8 | 숏폼 | `/yt-shorts` 기준(완결된 생각·전환·끝 문장)으로 구간 선정 → 새 첫 줄 `hookscore.py` → `scripts/shorts.py` | 숏폼 첫 화면 문구 ≠ 첫 대사 |
+| 9 | 업로드 | 스튜디오(Chrome), 10MB 초과 파일은 사용자 선택. 추후 YouTube Data API 전환(사용자 결정 대기) | **게이트 4** 무엇을·어디로·되돌릴 수 있나 |
+| 10 | 측정 | 48시간·7일: 리텐션 CSV(사용자 내보내기) → `retention.py csv --transcript subs/en.srt` | 가장 큰 이탈 1개 → 다음 편 3단계에 반영 |
 
 `/yt-edit`은 쓰지 않는다. 직접 녹음한 원본의 군더더기를 자르는 스킬인데 이 채널은 합성 음성이라 자를 게 없다. 사람이 내레이션을 녹음하게 되면 5단계 뒤에 넣는다.
 
