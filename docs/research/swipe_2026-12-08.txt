@@ -1,0 +1,64 @@
+
+  515 videos across 13 channels, outliers at 2.0x or better
+
+    55.56x  4,000,000  vs    72,000 median   Economy Media          How AI Became More Expensive Than The Workers It Rep
+            The Question
+    34.72x  2,500,000  vs    72,000 median   Economy Media          Why Tech Companies Are Quietly Cancelling AI Data Ce
+            The Question
+    18.59x  5,400,000  vs   290,500 median   GEN                    How Private Equity Turns Your Favorite Channels Into
+            The Question
+    18.06x  1,300,000  vs    72,000 median   Economy Media          How AI Is Making Everything More Expensive
+            The Question
+    15.64x    391,000  vs    25,000 median   Mr. Harris             6 Paths After High School Explained - Followed to Ag
+            The List
+    13.89x  1,000,000  vs    72,000 median   Economy Media          How Exactly OpenAI Plans to Socialize Its Losses
+            The Question
+    12.81x    922,000  vs    72,000 median   Economy Media          The AI Bubble Has Popped, and It's Worse Than We Tho
+            Unclassified
+    10.48x    262,000  vs    25,000 median   Mr. Harris             15 College Majors AI Will Make Worthless By 2030 Exp
+            The List
+    10.42x    750,000  vs    72,000 median   Economy Media          Why Companies Are Quietly Rehiring Software Engineer
+            The Question
+    10.36x    746,000  vs    72,000 median   Economy Media          Why the AI Data Center Boom Is Going Horribly Wrong
+            The Question
+     8.88x  1,500,000  vs   169,000 median   Logically Answered     $1 Billion To Forgotten: How Dollar Shave Club Lost 
+            Unclassified
+     8.28x    596,000  vs    72,000 median   Economy Media          Why Even Harvard’s Smartest Graduates Can’t Get a Jo
+            The Question
+     8.24x    206,000  vs    25,000 median   Mr. Harris             12 Majors Employers Will STOP ASKING About By 2027 —
+            The Warning
+     6.20x  1,800,000  vs   290,500 median   GEN                    If Housing is F*cked, Why Hasn’t It Crashed?
+            The Question
+     6.20x  1,800,000  vs   290,500 median   GEN                    How Private Equity Killed Fast Food
+            The Question
+     5.96x    149,000  vs    25,000 median   Mr. Harris             What the Top 1% Actually Studied in College?
+            The Question
+     5.83x    420,000  vs    72,000 median   Economy Media          Jobs AI Will Never Replace, Study Finds
+            The Impossible Claim
+     5.16x  1,500,000  vs   290,500 median   GEN                    WTF Is Happening To The Stock Market?
+            The Question
+     5.02x  2,200,000  vs   438,000 median   Damon Cassidy          The (Overdue) Collapse Of The AI Bubble
+            Unclassified
+     5.02x  2,200,000  vs   438,000 median   Damon Cassidy          Gen Alpha STILL Can't Read
+            Unclassified
+     4.98x  1,600,000  vs   321,500 median   The Infographics Show  Adobe Is (Finally) Paying for Its Subscription Traps
+            Unclassified
+     4.80x    120,000  vs    25,000 median   Mr. Harris             How Kids Change Between 6th and 12th Grade
+            The Question
+     4.79x  2,100,000  vs   438,000 median   Damon Cassidy          Baby Boomers: The Most "SELFISH" Generation Ever
+            Unclassified
+     4.79x  2,100,000  vs   438,000 median   Damon Cassidy          Why Gen Z GAVE UP Having Kids
+            The Question
+     4.64x    116,000  vs    25,000 median   Mr. Harris             Which College Degrees Actually Produce the Most Mill
+            The Question
+
+  formulas among the outliers
+    47x  The Question
+    44x  Unclassified
+     6x  The List
+     3x  The Warning
+     2x  The Impossible Claim
+     1x  Contrarian Flip
+     1x  The Statistic
+     1x  The Origin
+
