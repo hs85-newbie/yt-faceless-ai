@@ -1,0 +1,29 @@
+[
+ {
+  "id": "1",
+  "t0": 0.0,
+  "t1": 24.253,
+  "kicker": "IS KALSHI GAMBLING? &middot; PART 1/3",
+  "title": "$30K IN. <span class='good'>$436K</span> OUT. ON MADURO&rsquo;S ARREST.",
+  "next_kicker": "NEXT &middot; PART 2/3",
+  "next": "HOW THE APP GETS PAID EITHER WAY"
+ },
+ {
+  "id": "2",
+  "t0": 53.194,
+  "t1": 96.892,
+  "kicker": "IS KALSHI GAMBLING? &middot; PART 2/3",
+  "title": "THE APP GETS PAID WHETHER YOU <span class='good'>WIN</span> OR <span class='bad'>LOSE</span>",
+  "next_kicker": "NEXT &middot; PART 3/3",
+  "next": "IS IT EVEN LEGAL?"
+ },
+ {
+  "id": "3",
+  "t0": 161.796,
+  "t1": 189.672,
+  "kicker": "IS KALSHI GAMBLING? &middot; PART 3/3",
+  "title": "NEW YORK: <span class='bad'>$36B</span> LAWSUIT. THE FEDS: KEEP OPERATING.",
+  "next_kicker": "FULL VIDEO &middot; ON THE CHANNEL",
+  "next": "IS IT RIGGED? WHO&rsquo;S ON THE OTHER SIDE?"
+ }
+]
