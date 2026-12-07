@@ -61,7 +61,7 @@ This November, prediction markets traded a record one hundred forty-seven point 
 
 That number counts every contract at its full one-dollar value, even a five-cent long shot. So it's bigger than the cash people actually put in. [#19] But the growth is real.
 
-And most of it is sports. In July, about thirty-one billion of Kalshi's forty billion was sports. [#29]
+And most of it is sports. In July, about thirty-one billion of Kalshi's forty billion was sports. [#29] Kalshi says Super Bowl Sunday alone topped a billion dollars. [#27]
 
 In the first three months of this year, Americans bet about forty billion dollars at legal sportsbooks. Prediction markets traded about the same on sports, without being a sportsbook. [#20]
 
@@ -109,7 +109,7 @@ Kalshi has caught candidates betting on their own elections. Three congressional
 
 A YouTube channel editor was hit with a penalty of more than twenty thousand dollars, and a two-year ban, for trading on what they knew. Federal regulators now say insider-trading rules apply here too. [#24]
 
-On Polymarket, one study estimated that about a quarter of all trading over three years looked like wash trading: people trading with themselves to fake activity. It hasn't been peer reviewed yet. [#23]
+On Polymarket, one study estimated that about a quarter of all trading over three years looked like wash trading: people trading with themselves to fake activity. At one point, the estimate hit about sixty percent. It hasn't been peer reviewed yet. [#23]
 
 And the Maduro bet? There's no evidence that trader had inside information. But the timing is exactly why people keep asking. [#26]
 
