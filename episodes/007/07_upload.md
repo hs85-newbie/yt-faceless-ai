@@ -60,3 +60,9 @@ Not financial or legal advice. Narration uses a synthetic (AI) voice. No AI-gene
 | `EP007_short_1.mp4` | 24초 | Someone Turned $30K Into $436K Betting on Maduro's Arrest | Is Kalshi gambling? Part 1 of 3. Days before Maduro's arrest, a Polymarket account bet over $30,000 on it, at odds as low as 5.5%, and netted $436,759.61 (Fortune, Jan 5, 2026). |
 | `EP007_short_2.mp4` | 44초 | Why the Prediction App Wins Even When You Lose | Is Kalshi gambling? Part 2 of 3. You trade against other people, not the app. The app charges a fee on every trade, and Robinhood made $173M from event contracts in Q3 2026. |
 | `EP007_short_3.mp4` | 28초 | Is Kalshi Legal? New York Says No. The Feds Say Yes. | Is Kalshi gambling? Part 3 of 3. New York sued Kalshi for more than $36 billion; the CFTC ordered it to keep operating and sued nine states (CFTC, Aug 11, 2026). |
+
+## 게시 기록 (2026-12-08, 전체 공개)
+- 롱폼: C0e9f9JiTv0 (영어 자막 en.srt 첨부)
+- 숏폼 1: jK90QXFXw2c / 숏폼 2: xz-UzT_3oQY / 숏폼 3: 5YJs6SoXq6E
+- 남은 일(사용자): 롱폼 썸네일을 "동영상에서 선택"으로 0:33~0:35 프레임 지정
+- 후속: 업로드를 YouTube Data API(videos.insert)로 전환 예정(사용자 결정, 시기 미정)
