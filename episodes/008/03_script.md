@@ -107,7 +107,7 @@ Natural gas for power plants cost thirty-six percent more in 2025 than the year 
 
 And across the country, the bigger story is the wires: the poles, lines, and transformers that bring power to your street. The U.S. energy agency points to rising transmission and distribution costs. [#2]
 
-`[COLLAGE] paper utility pole, tags: "WIRES" · "GAS" · "STORMS" · "DATA CENTERS" (smallest)`
+`[COLLAGE] paper utility pole, tags: "WIRES" · "GAS" · "DISASTERS" · "DATA CENTERS" (smallest)`
 
 Then there's a twist. Researchers at Berkeley Lab compared states from 2019 to 2025. The states where demand grew fastest generally saw prices fall, after inflation. More customers spread the fixed cost of the wires over more sales. [#23]
 
@@ -153,7 +153,7 @@ So, why is your electric bill so high?
 
 If you're on the eastern grid, part of it is a hidden capacity charge, and data centers are the main reason that charge jumped.
 
-Everywhere else, it's mostly the wires, the gas, and the storms.
+Everywhere else, it's mostly the wires, the gas, and disaster costs. [#2, #24]
 
 To find out which one you're paying for, look up your utility. If it's in PJM, you're helping pay for the data center buildout. The question is whether you'll still be paying for the parts of it that never get built.
 
