@@ -1,6 +1,6 @@
 # EP008 — 업로드 패키지
 
-- 영상: `output/008/03_work/ep008_final.mp4` (5:35, 1920x1080 30fps) — 10MB 넘으므로 파일 선택은 사용자가
+- 영상: `output/008/04_exports/EP008_final.mp4` (5:35, 1920x1080 30fps) — 10MB 넘으므로 파일 선택은 사용자가
 - 자막: `episodes/008/subs/en.srt`(영어, 116조각)
 - 썸네일: 0:19~0:22 제목 숏(DATA CENTERS + 9.3×). 제목 문장 뒤 2.967초 정지 구간. 스튜디오 "동영상에서 선택"으로 0:20 근처 프레임
 - 챕터: `chapters.py --target 8`이 대본 장 경계 9개 중 8개를 찾음(2:33 "Paying for power…" 누락) → 대본 장 경계 9개를 그대로 쓰고 제목을 다시 씀
@@ -48,5 +48,18 @@ why is my electric bill so high, why are electric bills going up, are data cente
 ## 설정
 - 카테고리: Education / 언어: English / 아동용 아님 / AI 사용(사실적 합성): 아니요 / 공개 범위: 사용자 승인대로
 
-## 숏폼
-8단계에서 정한다.
+## 숏폼 3편
+
+설명란 공통 끝부분:
+```
+Full video on this channel: "Why Is My Electric Bill So High? The Hidden 9x Charge"
+Not financial advice. Narration uses a synthetic (AI) voice. No AI-generated video or images. Piano samples: "Salamander Grand Piano V3" by Alexander Holm, CC BY 3.0.
+
+#ElectricBill #DataCenters #EnergyPrices
+```
+
+| 파일 | 길이 | 제목 | 설명 첫 줄 |
+|---|---|---|---|
+| `EP008_short_1.mp4` | 29초 | The Hidden Charge on Your Electric Bill Jumped 9x | Why is my electric bill so high? Part 1 of 3. On the eastern U.S. grid (PJM), the capacity price went from $28.92 to $269.92 per megawatt-day, and the next three auctions hit the cap (PJM Inside Lines). |
+| `EP008_short_2.mp4` | 30초 | You May Be Paying for Canceled Data Centers | Why is my electric bill so high? Part 2 of 3. PJM's market monitor says the demand forecast behind the auction includes data centers that have "already been canceled" (Monitoring Analytics, Nov 12, 2026). |
+| `EP008_short_3.mp4` | 42초 | Is AI Raising Your Electric Bill? Outside the East, Mostly Not | Why is my electric bill so high? Part 3 of 3. Nationally, rising costs for the wires come first; Berkeley Lab found the states with the fastest demand growth generally saw real prices fall, 2019–2025. |
