@@ -28,7 +28,7 @@
 - [x] 4 제목·썸네일 — "Why Is My Electric Bill So High? The Hidden 9x Charge"(80, 짝 84) + 썸네일 DATA CENTERS
 - [x] 4b papercraft 오프닝 스틸 — 게이트 2b 승인(2026-12-17, 2차 스틸)
 - [x] 5 음성 — Kokoro am_michael 1.26×, 5분 35초(335.0초), 0.618T=207.0초 = s6_04 "the bigger story is the wires"(207.9초), 배경음악 덕킹 mix.wav
-- [ ] 6 모션 테스트 → 전체 렌더 — 게이트 3
+- [ ] 6 모션 테스트 → 전체 렌더 — 게이트 3 대기: 0~96초 모션 테스트(오프닝 8초 포함) 렌더 완료
 - [ ] 7 챕터·설명
 - [ ] 8 숏폼
 - [ ] 9 업로드 — 게이트 4

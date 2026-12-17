@@ -1,6 +1,6 @@
 """EP008 문서 콜라주 — Why Is My Electric Bill So High? 숏 목록만. 부품은 scripts/collage_kit.py.
 
-사용: python3 -I scripts/ep008_collage.py [final] → output/008/03_work/collage/ 에서 npx hyperframes render
+사용: python3 -I scripts/ep008_collage.py [final|test] → output/008/03_work/collage/ 에서 npx hyperframes render
 숫자: 전부 episodes/008/02_research.md 번호(주석 #N). 시장감시인 수치는 ESTIMATE, 전망은 PROJECTION 표시.
 오프닝: papercraft 클립(output/008/03_work/papercraft/frames/opener.mp4, 0~8초)이 있으면 맨 위에 깐다.
 썸네일 구간: s1_03 제목 숏 — 제목 문장 뒤 2.967초 정지(episodes/008/pauses.json).
@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from golden_kit import fill, fit_size, no_break_hyphen
-from collage_kit import bars, fork, note, pair, single, stamp, strip, tags, timing, word, write
+from collage_kit import bars, note, pair, single, stamp, strip, tags, timing, word, write
 
 L, END, G2 = timing("008")
 S = lambda k: L[k]
@@ -36,7 +36,8 @@ TITLE = fill("thumbnail", title=no_break_hyphen(GCFG["title"]), title_size=fit_s
 
 SHOTS = {   # 줄 id → (화면, 출처)
     "s1_01": (strip("A HIDDEN CHARGE. UP 9&times;.", S("s1_01")), PJM),   # #4 (오프닝 클립 아래 깔림)
-    "s1_02": (tags(T("s1_02", 2.0), ["EASTERN GRID: DATA CENTERS ARE A REAL PIECE", "EVERYWHERE ELSE: WIRES &amp; GAS"], y=377, seed=120, step=2.5), ""),
+    "s1_02": (word(233, "EASTERN GRID", "partly data centers", S("s1_02"), 21)
+              + word(1077, "ELSEWHERE", "mostly wires &amp; gas", T("s1_02", 4.0), 22, rot=1.618), ""),
     "s1_03": (f'<div class="pop full" data-t="{S("s1_03")}" data-r="0">{TITLE}</div>', PJM),
     "s2_01": (single(T("s2_01", 1.5), "+$25", "bad", "A MONTH, NEW JERSEY", "avg. home, from June 1, 2025 (+$22.67 to +$28.02)"), NJ),   # #14
     "s2_02": (stamp("&ldquo;THE MAIN DRIVER&rdquo;", T("s2_02", 1.0), 520, 420)
@@ -84,7 +85,8 @@ SHOTS = {   # 줄 id → (화면, 출처)
               + note("Real (inflation-adjusted) retail prices, by state, 2019&ndash;2025.", T("s6_05", 6.0), y=700), LBNL),   # #23
     "s6_06": (word(233, "&ldquo;DO NOT APPEAR TO ALTER&rdquo;", "data centers, by state", T("s6_06", 0.5), 33)
               + word(1077, "&ldquo;PAST NEED NOT BE PRELUDE&rdquo;", "the exception: PJM", T("s6_06", 4.0), 34, rot=1.618), LBNL),   # #23
-    "s6_07": (fork(S("s6_07"), '<div class="fk">OUTSIDE PJM: NOT THE MAIN REASON</div>', '<div class="fk">INSIDE PJM: ONE REAL PIECE</div>'), ""),
+    "s6_07": (word(233, "OUTSIDE PJM", "AI: not the main reason", S("s6_07"), 37)
+              + word(1077, "INSIDE PJM", "one real piece", T("s6_07", 3.0), 38, rot=1.618), ""),
     "s7_01": (pair(S("s7_01"), ("+$2.23", "neutral", "ONE NJ UTILITY", "June 2026"), ("&minus;$3.23", "good", "ANOTHER", "June 2026"), gap=3.0), NJ26),   # #15
     "s7_02": (stamp("PRICE CAP", T("s7_02", 0.5), 560, 420), NJ26),   # #15
     "s7_03": (single(T("s7_03", 5.0), "+$5&ndash;10B", "bad", "NEXT AUCTION", "data-center-related costs &middot; PROJECTION"), IMMQ),   # #12
@@ -103,4 +105,8 @@ SHOTS = {   # 줄 id → (화면, 출처)
 
 if __name__ == "__main__":
     clips = [(str(OPENER), 0, 8)] if OPENER.exists() else []
-    write("008", L, END, SHOTS, "final" in sys.argv, clips=clips)
+    if "test" in sys.argv:   # 모션 테스트: 오프닝·제목 정지·3장(용량 가격)까지, s4_01 직전에서 자른다
+        cut = L["s4_01"]
+        write("008", L, cut, {k: v for k, v in SHOTS.items() if L[k] < cut}, False, clips=clips)
+    else:
+        write("008", L, END, SHOTS, "final" in sys.argv, clips=clips)
