@@ -70,7 +70,7 @@ SHOTS = {   # 줄 id → (화면, 출처)
     "s5_01": (word(656, "&ldquo;ALREADY BEEN CANCELED&rdquo;", "data centers still in the forecast used for the auction", T("s5_01", 0.5), 42), IMMQ),   # #12
     "s5_02": (bars(S("s5_02"), [("IN VARIOUS STAGES", "50+ GW", 50, "neutral"), ("SIGNED CONTRACTS", "&asymp;10.4 GW", 10.4, "bad")],
                    "ONE VIRGINIA UTILITY'S DATA CENTER DEMAND", times=[T("s5_02", 2.5), T("s5_02", 8.0)]), DOM),   # #29
-    "s5_03": (strip("NO DATA CENTER FORECAST, NO SHORTAGE.", S("s5_03")), IMM),   # #9
+    "s5_03": (strip("NO DATA CENTER LOAD, NO SHORTAGE.", S("s5_03")), IMM),   # #9
     "s5_04": (stamp("PART GUESS", T("s5_04", 0.5), 560, 600), ""),
     "s5_05": (strip("WHAT ABOUT EVERYONE ELSE?", S("s5_05")), ""),
     "s6_01": (strip("IT GETS MORE COMPLICATED.", S("s6_01")), ""),
