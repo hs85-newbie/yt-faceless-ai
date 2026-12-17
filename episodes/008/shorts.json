@@ -1,0 +1,29 @@
+[
+ {
+  "id": "1",
+  "t0": 61.33,
+  "t1": 90.02,
+  "kicker": "EASTERN U.S. GRID &middot; PART 1/3",
+  "title": "YOU PAY A HIDDEN CHARGE THAT JUMPED <span class='bad'>9&times;</span>",
+  "next_kicker": "NEXT &middot; PART 2/3",
+  "next": "WHY IT JUMPED: DATA CENTERS"
+ },
+ {
+  "id": "2",
+  "t0": 153.05,
+  "t1": 183.36,
+  "kicker": "EASTERN U.S. GRID &middot; PART 2/3",
+  "title": "YOU MAY BE PAYING FOR DATA CENTERS THAT WERE ALREADY <span class='bad'>CANCELED</span>",
+  "next_kicker": "NEXT &middot; PART 3/3",
+  "next": "OUTSIDE THE EAST, IT&rsquo;S NOT AI"
+ },
+ {
+  "id": "3",
+  "t0": 207.9,
+  "t1": 249.45,
+  "kicker": "WHY IS MY ELECTRIC BILL SO HIGH? &middot; PART 3/3",
+  "title": "IS AI RAISING YOUR BILL? OUTSIDE THE EAST, <span class='good'>MOSTLY NOT</span>",
+  "next_kicker": "FULL VIDEO &middot; ON THE CHANNEL",
+  "next": "WHO SHOULD PAY FOR THE DATA CENTER BUILDOUT?"
+ }
+]

@@ -1,0 +1,463 @@
+1
+00:00:00,000 --> 00:00:04,697
+In thirteen states, you pay a hidden monthly charge that jumped nine times over.
+
+2
+00:00:04,697 --> 00:00:06,635
+Data centers are the main reason.
+
+3
+00:00:06,755 --> 00:00:09,222
+So, is AI why your electric bill is so high?
+
+4
+00:00:09,222 --> 00:00:09,615
+Partly.
+
+5
+00:00:09,615 --> 00:00:13,091
+If you're on the eastern grid, it's a real piece of your bill.
+
+6
+00:00:13,091 --> 00:00:16,568
+Everywhere else, the bigger reasons are the wires and the gas.
+
+7
+00:00:16,688 --> 00:00:18,843
+Here's how to tell which one you're paying for.
+
+8
+00:00:22,160 --> 00:00:22,756
+Last June,
+
+9
+00:00:22,756 --> 00:00:25,737
+families in New Jersey opened their electric bills
+
+10
+00:00:25,737 --> 00:00:28,838
+and found them up about twenty-five dollars a month.
+
+11
+00:00:28,838 --> 00:00:29,434
+In one go.
+
+12
+00:00:29,554 --> 00:00:32,013
+The state's regulators didn't blame the weather.
+
+13
+00:00:32,013 --> 00:00:35,599
+They named something most people have never heard of: a power auction.
+
+14
+00:00:35,599 --> 00:00:37,341
+"The main driver," they called it.
+
+15
+00:00:37,461 --> 00:00:39,368
+It's not just New Jersey.
+
+16
+00:00:39,368 --> 00:00:40,588
+Across the U.S.,
+
+17
+00:00:40,588 --> 00:00:46,233
+the average home paid just under fourteen cents per kilowatt-hour in 2021.
+
+18
+00:00:46,233 --> 00:00:48,597
+By 2025, it was over seventeen.
+
+19
+00:00:48,717 --> 00:00:51,442
+But that auction is the part almost nobody sees.
+
+20
+00:00:51,442 --> 00:00:52,237
+So what is it?
+
+21
+00:00:52,587 --> 00:00:56,013
+Picture the hottest afternoon of the year, three years from now.
+
+22
+00:00:56,013 --> 00:00:57,512
+Every air conditioner is on.
+
+23
+00:00:57,512 --> 00:01:01,206
+The grid has to be sure there are enough power plants ready that day.
+
+24
+00:01:01,326 --> 00:01:05,573
+So the grid operator in the East, called PJM, runs an auction years ahead.
+
+25
+00:01:05,573 --> 00:01:09,189
+Power plants promise to be there, and get paid for the promise.
+
+26
+00:01:09,189 --> 00:01:13,379
+That payment is called a capacity price, and it ends up inside your bill.
+
+27
+00:01:13,499 --> 00:01:15,533
+For the year starting June 2024,
+
+28
+00:01:15,533 --> 00:01:19,536
+that price was about twenty-nine dollars per megawatt, per day.
+
+29
+00:01:19,656 --> 00:01:22,302
+For the next year, it was two hundred and seventy.
+
+30
+00:01:22,422 --> 00:01:25,194
+That's the jump that landed in New Jersey's bills.
+
+31
+00:01:25,194 --> 00:01:26,801
+And it didn't come back down.
+
+32
+00:01:26,801 --> 00:01:30,016
+The next three auctions all hit the maximum price allowed.
+
+33
+00:01:30,136 --> 00:01:32,594
+But a price doesn't jump nine times on its own.
+
+34
+00:01:32,594 --> 00:01:35,576
+Something on the other side of the auction had to change.
+
+35
+00:01:35,926 --> 00:01:37,830
+The grid's demand forecast went up.
+
+36
+00:01:37,830 --> 00:01:38,102
+Fast.
+
+37
+00:01:38,222 --> 00:01:43,423
+PJM's actual summer peak rose by about nine thousand megawatts in two years.
+
+38
+00:01:43,423 --> 00:01:48,761
+A forecast written in 2022 had expected growth of about half a percent a year.
+
+39
+00:01:48,881 --> 00:01:51,015
+And what was pushing the forecast up?
+
+40
+00:01:51,015 --> 00:01:54,015
+The grid's independent watchdog, the market monitor,
+
+41
+00:01:54,015 --> 00:01:56,091
+has a one-word answer: data centers.
+
+42
+00:01:56,091 --> 00:01:59,206
+Its words: data center growth is "the primary reason."
+
+43
+00:01:59,326 --> 00:02:04,020
+One large data center can use as much electricity as a hundred thousand homes.
+
+44
+00:02:04,140 --> 00:02:06,449
+So the monitor ran the numbers both ways.
+
+45
+00:02:06,449 --> 00:02:10,110
+The latest auction cost about sixteen point four billion dollars.
+
+46
+00:02:10,110 --> 00:02:13,658
+Take the data centers out of the forecast, and by its estimate,
+
+47
+00:02:13,658 --> 00:02:16,418
+that bill drops by about six point three billion.
+
+48
+00:02:16,418 --> 00:02:17,601
+Thirty-eight percent.
+
+49
+00:02:17,721 --> 00:02:19,318
+Add up the last four auctions,
+
+50
+00:02:19,318 --> 00:02:22,990
+and the monitor's estimate is twenty-nine point four billion dollars.
+
+51
+00:02:23,110 --> 00:02:24,802
+That's not all on households.
+
+52
+00:02:24,802 --> 00:02:27,778
+Stores, offices, and factories pay their share too.
+
+53
+00:02:27,778 --> 00:02:30,812
+But it is real money, and it shows up in real bills.
+
+54
+00:02:30,932 --> 00:02:32,702
+And here's the part most people miss.
+
+55
+00:02:33,052 --> 00:02:36,679
+That forecast includes data centers that, in the monitor's words,
+
+56
+00:02:36,679 --> 00:02:40,306
+have "already been canceled," or are unlikely to show up on time.
+
+57
+00:02:40,426 --> 00:02:42,269
+Look at one utility in Virginia.
+
+58
+00:02:42,269 --> 00:02:46,532
+It says it has more than fifty gigawatts of data center demand "in various
+
+59
+00:02:46,532 --> 00:02:50,794
+stages of contracting." The part with signed power contracts is about ten.
+
+60
+00:02:50,914 --> 00:02:52,188
+About the latest auction,
+
+61
+00:02:52,188 --> 00:02:55,246
+the monitor is blunt: without the forecast data center load,
+
+62
+00:02:55,246 --> 00:02:57,335
+there would have been no shortage at all.
+
+63
+00:02:57,455 --> 00:02:58,919
+So if you live on this grid,
+
+64
+00:02:58,919 --> 00:03:02,527
+part of your bill is paying for plants to serve demand that is still,
+
+65
+00:03:02,527 --> 00:03:03,364
+partly, a guess.
+
+66
+00:03:03,484 --> 00:03:04,796
+But that's only one grid.
+
+67
+00:03:04,796 --> 00:03:06,108
+What about everyone else?
+
+68
+00:03:06,458 --> 00:03:08,912
+Here's where the story gets more complicated.
+
+69
+00:03:09,032 --> 00:03:13,214
+Even inside PJM, the capacity price wasn't the biggest thing.
+
+70
+00:03:13,214 --> 00:03:18,905
+In 2025, it added about nine-tenths of a cent per kilowatt-hour to wholesale costs.
+
+71
+00:03:18,905 --> 00:03:21,853
+Higher fuel prices added almost twice that.
+
+72
+00:03:21,973 --> 00:03:24,942
+Natural gas for power plants cost thirty-six
+
+73
+00:03:24,942 --> 00:03:27,776
+percent more in 2025 than the year before.
+
+74
+00:03:27,896 --> 00:03:31,655
+And across the country, the bigger story is the wires: the poles,
+
+75
+00:03:31,655 --> 00:03:34,893
+lines, and transformers that bring power to your street.
+
+76
+00:03:34,893 --> 00:03:39,288
+The U.S. energy agency points to rising transmission and distribution costs.
+
+77
+00:03:39,408 --> 00:03:40,803
+Then there's a twist.
+
+78
+00:03:40,803 --> 00:03:44,921
+Researchers at Berkeley Lab compared states from 2019 to 2025.
+
+79
+00:03:44,921 --> 00:03:50,234
+The states where demand grew fastest generally saw prices fall, after inflation.
+
+80
+00:03:50,234 --> 00:03:54,618
+More customers spread the fixed cost of the wires over more sales.
+
+81
+00:03:54,738 --> 00:03:57,840
+They found data centers "do not appear to alter" that.
+
+82
+00:03:57,840 --> 00:04:00,310
+But they added a warning: "Past need not be
+
+83
+00:04:00,310 --> 00:04:02,952
+prelude." And they named PJM as the exception.
+
+84
+00:04:03,072 --> 00:04:07,530
+So, outside the eastern grid, AI is not the main reason your bill is up.
+
+85
+00:04:07,530 --> 00:04:09,450
+Inside it, it's one real piece.
+
+86
+00:04:09,800 --> 00:04:13,136
+In New Jersey, the next year's bill change was almost flat.
+
+87
+00:04:13,136 --> 00:04:16,697
+One utility went up two dollars and twenty-three cents a month.
+
+88
+00:04:16,697 --> 00:04:17,715
+Another went down.
+
+89
+00:04:17,835 --> 00:04:20,846
+Partly because a price cap was agreed for these auctions.
+
+90
+00:04:20,846 --> 00:04:22,114
+The spike happened once.
+
+91
+00:04:22,114 --> 00:04:23,382
+It didn't keep climbing.
+
+92
+00:04:23,502 --> 00:04:25,432
+But the cap doesn't erase the step.
+
+93
+00:04:25,432 --> 00:04:27,748
+Those higher prices are still in the bill.
+
+94
+00:04:27,748 --> 00:04:29,126
+And for the next auction,
+
+95
+00:04:29,126 --> 00:04:31,773
+the market monitor estimates another five to ten
+
+96
+00:04:31,773 --> 00:04:34,254
+billion dollars in data-center-related costs.
+
+97
+00:04:34,374 --> 00:04:40,285
+Data centers used four point seven percent of all U.S. electricity in 2024.
+
+98
+00:04:40,285 --> 00:04:43,910
+By 2030, the main projection is almost twelve.
+
+99
+00:04:44,030 --> 00:04:45,502
+So who should pay for that?
+
+100
+00:04:45,852 --> 00:04:47,708
+Some states have started to answer.
+
+101
+00:04:47,828 --> 00:04:48,300
+In Ohio,
+
+102
+00:04:48,300 --> 00:04:52,020
+new data centers over twenty-five megawatts now have to pay for
+
+103
+00:04:52,020 --> 00:04:55,503
+at least eighty-five percent of the power they sign up for,
+
+104
+00:04:55,503 --> 00:04:56,212
+used or not.
+
+105
+00:04:56,332 --> 00:05:01,161
+Virginia created a new rate class for the biggest users, starting in 2027,
+
+106
+00:05:01,161 --> 00:05:05,142
+with fourteen-year contracts and exit fees if they walk away.
+
+107
+00:05:05,262 --> 00:05:06,275
+The idea is simple.
+
+108
+00:05:06,275 --> 00:05:10,702
+If a data center gets canceled, the bill for its power plant shouldn't land on you.
+
+109
+00:05:11,052 --> 00:05:13,356
+So, why is your electric bill so high?
+
+110
+00:05:13,476 --> 00:05:17,304
+If you're on the eastern grid, part of it is a hidden capacity charge,
+
+111
+00:05:17,304 --> 00:05:20,367
+and data centers are the main reason that charge jumped.
+
+112
+00:05:20,487 --> 00:05:24,071
+Everywhere else, it's mostly the wires, the gas, and disaster costs.
+
+113
+00:05:24,191 --> 00:05:27,401
+To find out which one you're paying for, look up your utility.
+
+114
+00:05:27,401 --> 00:05:30,715
+If it's in PJM, you're helping pay for the data center buildout.
+
+115
+00:05:30,715 --> 00:05:33,097
+The question is whether you'll still be paying
+
+116
+00:05:33,097 --> 00:05:35,220
+for the parts of it that never get built.

@@ -1,0 +1,52 @@
+# EP008 — 업로드 패키지
+
+- 영상: `output/008/03_work/ep008_final.mp4` (5:35, 1920x1080 30fps) — 10MB 넘으므로 파일 선택은 사용자가
+- 자막: `episodes/008/subs/en.srt`(영어, 116조각)
+- 썸네일: 0:19~0:22 제목 숏(DATA CENTERS + 9.3×). 제목 문장 뒤 2.967초 정지 구간. 스튜디오 "동영상에서 선택"으로 0:20 근처 프레임
+- 챕터: `chapters.py --target 8`이 대본 장 경계 9개 중 8개를 찾음(2:33 "Paying for power…" 누락) → 대본 장 경계 9개를 그대로 쓰고 제목을 다시 씀
+
+## 제목
+Why Is My Electric Bill So High? The Hidden 9x Charge
+
+(예비: The Hidden Charge on Your Electric Bill That Jumped 9x — `04_package.md`)
+
+## 설명란 (외부 링크 없음)
+
+```
+Why is your electric bill so high? If you live on the eastern U.S. grid (PJM: 13 states plus DC), part of the answer is a hidden capacity charge that jumped from $28.92 to $269.92 per megawatt-day, and the grid's market monitor names data centers as the primary reason. Everywhere else, the bigger reasons are rising costs for the wires, natural gas, and disasters. This video explains how the capacity auction ends up in your bill, how much of it the market monitor estimates comes from data centers, the counter-evidence from Berkeley Lab, and how Ohio and Virginia are changing who pays.
+
+0:00 Why is my electric bill so high?
+0:22 New Jersey's $25 jump
+0:52 The hidden capacity charge
+1:35 Why the price jumped
+2:33 Paying for power that may never come
+3:06 The bigger reasons: wires and gas
+4:09 Did it stop?
+4:45 Who pays next
+5:11 How to tell which one you're paying for
+
+Sources
+- PJM Inside Lines, capacity auction results (Jul 30, 2024; Jul 22, 2025; Dec 17, 2025; Jul 14, 2026)
+- Monitoring Analytics (PJM independent market monitor), Analysis of the 2028/2029 RPM Base Residual Auction, Part A (Oct 30, 2026); 2026 Q3 State of the Market Report (Nov 12, 2026). Data center cost figures are the monitor's estimates.
+- New Jersey Board of Public Utilities, electricity auction announcements (Feb 12, 2025; Feb 12, 2026)
+- U.S. Energy Information Administration, Electric Power Monthly Table 5.3; Short-Term Energy Outlook (Dec 2026)
+- Lawrence Berkeley National Laboratory & Brattle, Retail Electricity Price Trends and Drivers, 2026 Edition (Jul 2026)
+- Lawrence Berkeley National Laboratory, United States Data Center Energy Usage Report: 2025 Update. 2030 figures are projections.
+- Office of the Ohio Consumers' Counsel, Quick Facts: Data Centers in Ohio; Utility Dive (Jul 10, 2025)
+- Virginia State Corporation Commission, Final Order, Case No. PUR-2025-00058 (Nov 25, 2025)
+- Dominion Energy Q1 2026 earnings call (May 1, 2026)
+
+Not financial advice. Narration uses a synthetic (AI) voice. The opening is a paper model built in code; collage and charts are drawn in code from the data. No AI-generated video or images.
+Original score. Piano samples: "Salamander Grand Piano V3" by Alexander Holm, CC BY 3.0. Orchestral samples: VS Chamber Orchestra: Community Edition, Versilian Studios (CC0).
+
+#ElectricBill #DataCenters #EnergyPrices
+```
+
+## 태그
+why is my electric bill so high, why are electric bills going up, are data centers raising electric bills, ai electricity bill, capacity charge electric bill, pjm capacity auction, electricity prices 2026, data centers electricity, new jersey electric bill, electric bill explained
+
+## 설정
+- 카테고리: Education / 언어: English / 아동용 아님 / AI 사용(사실적 합성): 아니요 / 공개 범위: 사용자 승인대로
+
+## 숏폼
+8단계에서 정한다.

@@ -58,8 +58,8 @@ SHOTS = {   # 줄 id → (화면, 출처)
     "s4_02": (bars(S("s4_02"), [("2024", "148,890 MW", 148.89, "neutral"), ("2026", "158,005 MW", 158.005, "bad")],
                    "PJM ACTUAL SUMMER PEAK", times=[T("s4_02", 1.0), T("s4_02", 3.0)])
               + note("A 2022 forecast expected about 0.5% a year.", T("s4_02", 6.0), y=760), IMM),   # #11
-    "s4_03": (stamp("&ldquo;THE PRIMARY REASON&rdquo;", T("s4_03", 5.0), 480, 420)
-              + note("Market monitor, on data center load growth.", T("s4_03", 6.5), y=700), IMM),   # #10
+    "s4_03": (stamp("&ldquo;THE PRIMARY REASON&rdquo;", T("s4_03", 1.0), 480, 420)
+              + note("Market monitor, on data center load growth.", T("s4_03", 2.5), y=700), IMM),   # #10
     "s4_04": (pair(S("s4_04"), ("1", "bad", "LARGE DATA CENTER", ""), ("100,000", "neutral", "HOMES", "same electricity, up to"), gap=1.5), OCC),   # #19
     "s4_05": (bars(S("s4_05"), [("ACTUAL", "$16.4B", 16.41, "neutral"), ("DATA CENTERS' PART", "$6.3B", 6.27, "bad")],
                    "2028/29 AUCTION &middot; ESTIMATE", times=[T("s4_05", 2.0), T("s4_05", 6.0)])
@@ -68,12 +68,12 @@ SHOTS = {   # 줄 id → (화면, 출처)
     "s4_07": (tags(T("s4_07", 1.0), ["HOMES", "STORES", "OFFICES", "FACTORIES"], y=377, seed=130, step=0.6)
               + note("All customers share the cost.", T("s4_07", 3.5), y=700), ""),
     "s4_08": (strip("THE PART MOST PEOPLE MISS.", S("s4_08")), ""),
-    "s5_01": (stamp("&ldquo;ALREADY BEEN CANCELED&rdquo;", T("s5_01", 2.5), 420, 420)
-              + note("Included in the forecast used for the auction.", T("s5_01", 4.5), y=700), IMMQ),   # #12
+    "s5_01": (stamp("&ldquo;ALREADY BEEN CANCELED&rdquo;", T("s5_01", 0.5), 420, 420)
+              + note("Included in the forecast used for the auction.", T("s5_01", 2.0), y=700), IMMQ),   # #12
     "s5_02": (bars(S("s5_02"), [("IN VARIOUS STAGES", "50+ GW", 50, "neutral"), ("SIGNED CONTRACTS", "&asymp;10.4 GW", 10.4, "bad")],
                    "ONE VIRGINIA UTILITY'S DATA CENTER DEMAND", times=[T("s5_02", 2.5), T("s5_02", 8.0)]), DOM),   # #29
     "s5_03": (strip("NO DATA CENTER FORECAST, NO SHORTAGE.", S("s5_03")), IMM),   # #9
-    "s5_04": (stamp("PART GUESS", T("s5_04", 3.0), 560, 600), ""),
+    "s5_04": (stamp("PART GUESS", T("s5_04", 0.5), 560, 600), ""),
     "s5_05": (strip("WHAT ABOUT EVERYONE ELSE?", S("s5_05")), ""),
     "s6_01": (strip("IT GETS MORE COMPLICATED.", S("s6_01")), ""),
     "s6_02": (bars(S("s6_02"), [("CAPACITY", "+0.9&cent;", 0.9, "neutral"), ("FUEL", "+1.7&cent;", 1.7, "bad")],
@@ -81,15 +81,15 @@ SHOTS = {   # 줄 id → (화면, 출처)
     "s6_03": (single(T("s6_03", 0.8), "+36%", "bad", "NATURAL GAS FOR POWER", "2025 vs 2024"), LBNL),   # #24
     "s6_04": (tags(T("s6_04", 1.0), ["POLES", "LINES", "TRANSFORMERS"], y=300, seed=140, step=0.8)
               + stamp("THE WIRES", G2, 560, 640), EIA2),   # #2 · 0.618T 클라이맥스
-    "s6_05": (strip("FASTEST DEMAND GROWTH &rarr; PRICES FELL", T("s6_05", 4.0))
-              + note("Real (inflation-adjusted) retail prices, by state, 2019&ndash;2025.", T("s6_05", 6.0), y=700), LBNL),   # #23
+    "s6_05": (strip("FASTEST DEMAND GROWTH &rarr; PRICES FELL", T("s6_05", 0.5))
+              + note("Real (inflation-adjusted) retail prices, by state, 2019&ndash;2025.", T("s6_05", 2.5), y=700), LBNL),   # #23
     "s6_06": (word(233, "&ldquo;DO NOT APPEAR TO ALTER&rdquo;", "data centers, by state", T("s6_06", 0.5), 33)
               + word(1077, "&ldquo;PAST NEED NOT BE PRELUDE&rdquo;", "the exception: PJM", T("s6_06", 4.0), 34, rot=1.618), LBNL),   # #23
     "s6_07": (word(233, "OUTSIDE PJM", "AI: not the main reason", S("s6_07"), 37)
               + word(1077, "INSIDE PJM", "one real piece", T("s6_07", 3.0), 38, rot=1.618), ""),
     "s7_01": (pair(S("s7_01"), ("+$2.23", "neutral", "ONE NJ UTILITY", "June 2026"), ("&minus;$3.23", "good", "ANOTHER", "June 2026"), gap=3.0), NJ26),   # #15
     "s7_02": (stamp("PRICE CAP", T("s7_02", 0.5), 560, 420), NJ26),   # #15
-    "s7_03": (single(T("s7_03", 5.0), "+$5&ndash;10B", "bad", "NEXT AUCTION", "data-center-related costs &middot; PROJECTION"), IMMQ),   # #12
+    "s7_03": (single(T("s7_03", 1.0), "+$5&ndash;10B", "bad", "NEXT AUCTION", "data-center-related costs &middot; PROJECTION"), IMMQ),   # #12
     "s7_04": (bars(S("s7_04"), [("2024", "4.7%", 4.7, "neutral"), ("2030", "11.8%", 11.8, "bad")],
                    "DATA CENTERS' SHARE OF U.S. ELECTRICITY &middot; 2030 = PROJECTION (9.5&ndash;15.3%)", times=[T("s7_04", 1.0), T("s7_04", 4.0)]), LBNL21),   # #21
     "s7_05": (strip("WHO SHOULD PAY?", S("s7_05")), ""),
