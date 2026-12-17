@@ -58,8 +58,7 @@ SHOTS = {   # 줄 id → (화면, 출처)
     "s4_02": (bars(S("s4_02"), [("2024", "148,890 MW", 148.89, "neutral"), ("2026", "158,005 MW", 158.005, "bad")],
                    "PJM ACTUAL SUMMER PEAK", times=[T("s4_02", 1.0), T("s4_02", 3.0)])
               + note("A 2022 forecast expected about 0.5% a year.", T("s4_02", 6.0), y=760), IMM),   # #11
-    "s4_03": (stamp("&ldquo;THE PRIMARY REASON&rdquo;", T("s4_03", 1.0), 480, 420)
-              + note("Market monitor, on data center load growth.", T("s4_03", 2.5), y=700), IMM),   # #10
+    "s4_03": (word(656, "&ldquo;THE PRIMARY REASON&rdquo;", "the market monitor, on data center load growth", T("s4_03", 1.0), 41), IMM),   # #10
     "s4_04": (pair(S("s4_04"), ("1", "bad", "LARGE DATA CENTER", ""), ("100,000", "neutral", "HOMES", "same electricity, up to"), gap=1.5), OCC),   # #19
     "s4_05": (bars(S("s4_05"), [("ACTUAL", "$16.4B", 16.41, "neutral"), ("DATA CENTERS' PART", "$6.3B", 6.27, "bad")],
                    "2028/29 AUCTION &middot; ESTIMATE", times=[T("s4_05", 2.0), T("s4_05", 6.0)])
@@ -68,8 +67,7 @@ SHOTS = {   # 줄 id → (화면, 출처)
     "s4_07": (tags(T("s4_07", 1.0), ["HOMES", "STORES", "OFFICES", "FACTORIES"], y=377, seed=130, step=0.6)
               + note("All customers share the cost.", T("s4_07", 3.5), y=700), ""),
     "s4_08": (strip("THE PART MOST PEOPLE MISS.", S("s4_08")), ""),
-    "s5_01": (stamp("&ldquo;ALREADY BEEN CANCELED&rdquo;", T("s5_01", 0.5), 420, 420)
-              + note("Included in the forecast used for the auction.", T("s5_01", 2.0), y=700), IMMQ),   # #12
+    "s5_01": (word(656, "&ldquo;ALREADY BEEN CANCELED&rdquo;", "data centers still in the forecast used for the auction", T("s5_01", 0.5), 42), IMMQ),   # #12
     "s5_02": (bars(S("s5_02"), [("IN VARIOUS STAGES", "50+ GW", 50, "neutral"), ("SIGNED CONTRACTS", "&asymp;10.4 GW", 10.4, "bad")],
                    "ONE VIRGINIA UTILITY'S DATA CENTER DEMAND", times=[T("s5_02", 2.5), T("s5_02", 8.0)]), DOM),   # #29
     "s5_03": (strip("NO DATA CENTER FORECAST, NO SHORTAGE.", S("s5_03")), IMM),   # #9
