@@ -26,7 +26,7 @@
 - [x] 2 리서치 — 29행, 15행 원문 대조 ✔(숫자 오류 0, 문구 3곳 수정)
 - [x] 3 대본(훅 채점) — 게이트 2 승인(2026-12-15, 길이 그대로): v1 1,032단어(약 6.5~7분), 훅 E 52점(EP007 41 대비 +11)
 - [x] 4 제목·썸네일 — "Why Is My Electric Bill So High? The Hidden 9x Charge"(80, 짝 84) + 썸네일 DATA CENTERS
-- [ ] 4b papercraft 오프닝 스틸 — 게이트 2b
+- [x] 4b papercraft 오프닝 스틸 — 게이트 2b 승인(2026-12-17, 2차 스틸)
 - [x] 5 음성 — Kokoro am_michael 1.26×, 5분 35초(335.0초), 0.618T=207.0초 = s6_04 "the bigger story is the wires"(207.9초), 배경음악 덕킹 mix.wav
 - [ ] 6 모션 테스트 → 전체 렌더 — 게이트 3
 - [ ] 7 챕터·설명
