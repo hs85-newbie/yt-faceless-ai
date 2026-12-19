@@ -69,3 +69,8 @@ Not financial advice. Narration uses a synthetic (AI) voice. No AI-generated vid
 - 숏폼 1: https://youtube.com/shorts/Xx9APo_Xokg
 - 숏폼 2: https://youtube.com/shorts/DtXxvj-nLPE
 - 숏폼 3: https://youtube.com/shorts/com4Qmde3JA (업로드 직후 저작권 검토 중)
+
+## 썸네일 (2026-12-19 확인)
+- 스튜디오 "다시 선택"은 자동 프레임 3장만 보여 준다(페이퍼크래프트 마을 / 38% 막대 / 4.7%→11.8% 막대). 0:20 썸네일 구간은 고를 수 없다 → 영상 안에 썸네일 구간을 넣는 방식은 효과 없음.
+- 맞춤 썸네일 "파일 업로드"는 반영되지 않음. 전화 인증이 필요한데 올해 인증 한도가 찼다(사용자 확인) → 2027년 1월에 인증.
+- 그때까지 페이퍼크래프트 마을 프레임 유지. 인증 후 `output/008/04_exports/EP008_thumb.jpg`(0:20 프레임, 1280×720)를 올린다. EP004·005·007 썸네일도 같이.
