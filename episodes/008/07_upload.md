@@ -63,3 +63,9 @@ Not financial advice. Narration uses a synthetic (AI) voice. No AI-generated vid
 | `EP008_short_1.mp4` | 29초 | The Hidden Charge on Your Electric Bill Jumped 9x | Why is my electric bill so high? Part 1 of 3. On the eastern U.S. grid (PJM), the capacity price went from $28.92 to $269.92 per megawatt-day, and the next three auctions hit the cap (PJM Inside Lines). |
 | `EP008_short_2.mp4` | 30초 | You May Be Paying for Canceled Data Centers | Why is my electric bill so high? Part 2 of 3. PJM's market monitor says the demand forecast behind the auction includes data centers that have "already been canceled" (Monitoring Analytics, Nov 12, 2026). |
 | `EP008_short_3.mp4` | 42초 | Is AI Raising Your Electric Bill? Outside the East, Mostly Not | Why is my electric bill so high? Part 3 of 3. Nationally, rising costs for the wires come first; Berkeley Lab found the states with the fastest demand growth generally saw real prices fall, 2019–2025. |
+
+## 업로드 기록 (2026-12-19, 게이트 4 승인 후 전체 공개)
+- 롱폼: https://youtu.be/sPqwUHcgrWw — 영어(미국) 자막 116조각, 태그 10개, 교육, 아동용 아님, AI 사용 "아니요". 썸네일 미지정(사용자가 0:20 근처 프레임 지정 예정)
+- 숏폼 1: https://youtube.com/shorts/Xx9APo_Xokg
+- 숏폼 2: https://youtube.com/shorts/DtXxvj-nLPE
+- 숏폼 3: https://youtube.com/shorts/com4Qmde3JA (업로드 직후 저작권 검토 중)
